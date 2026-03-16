@@ -1,0 +1,5 @@
+{
+  "name": "CryptoSwap",
+  "description": "Instant fiat-to-crypto and crypto-to-fiat converter with real-time rates and transaction history.",
+  "requestFramePermissions": []
+}
